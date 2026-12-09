@@ -12,10 +12,14 @@ nlwiki-stemprocedure:
   wiki: nl.wikipedia.org
   language: nl
   title: Voting eligibility on Dutch Wikipedia
-  scope: All votes (stemmingen) held under the Stemprocedure
+  scope: >-
+    Votes (stemmingen) held in the Stemlokaal under the Stemprocedure, except
+    the vote to remove an Arbitration Committee member, which adds an activity
+    requirement. Moderator nominations and removals and ArbCom elections have
+    their own rules and are not covered.
   sources:
     - https://nl.wikipedia.org/wiki/Wikipedia:Stemprocedure
-  verified: 2026-09-01
+  verified: 2026-12-09
   original_text: >-
     Stemmen mag iedere gebruiker met bewerkingsrechten op de stempagina,
     die voldoet aan de volgende twee voorwaarden: hij of zij heeft (minstens)
@@ -59,6 +63,13 @@ nlwiki-stemprocedure:
     With neither, both are measured from now: ask after the vote opens and edits
     made since the proposal are wrongly counted, ask before it and the bar sits
     earlier than the policy sets it.
+
+    Votes with their own rules are outside this entry. The vote to remove an
+    Arbitration Committee member follows the Stemprocedure but also requires at
+    least 100 non-vandalism edits in the twelve months up to two weeks before
+    the vote starts (Wikipedia:Arbitragecommissie/Reglementen, article 12). ArbCom
+    elections (article 3 there) and moderator nominations and removals
+    (Wikipedia:Regelingen rond moderatoren) each set their own requirements.
 
 dewiki-stimmberechtigung:
   wiki: de.wikipedia.org
