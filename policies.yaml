@@ -174,7 +174,7 @@ enwiki-arbcom:
 meta-global:
   wiki: meta.wikimedia.org
   language: en
-  title: Not blocked anywhere in the movement
+  title: Not blocked on Meta
   scope: >-
     A minimal baseline for cross-wiki consultations: no per-project activity
     bar, only that the account is in good standing movement-wide.
